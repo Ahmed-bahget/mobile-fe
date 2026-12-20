@@ -8,7 +8,7 @@ An Expo / React Native app for booking sports pitches: sign in, browse pitches, 
 
 ![Pitch list running as a web build](docs/pitches-list.png)
 
-*The app running as the Expo web export, with the API stubbed locally so the screens render without a backend.*
+*The app running as the Expo web export with a stubbed API, so the list renders without a backend. The two photos come from the stub as placeholders; the app itself only displays whatever URL the API returns.*
 
 ## Stack
 
