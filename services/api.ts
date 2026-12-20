@@ -10,7 +10,11 @@ import {
   TimeSlot,
 } from '@/types/api';
 
-const API_BASE_URL = 'http://31.97.76.53:3000';
+// Base URL of the backend. Set EXPO_PUBLIC_API_URL at build time (an https:// URL:
+// iOS blocks cleartext http by default and Android 9+ does too, so a plain-http
+// IP address only works in a debug build on a permissive network).
+const API_BASE_URL =
+  process.env.EXPO_PUBLIC_API_URL ?? 'http://31.97.76.53:3000';
 
 class ApiService {
   private token: string | null = null;
