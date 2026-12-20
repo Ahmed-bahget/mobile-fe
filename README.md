@@ -6,6 +6,10 @@ Mobile app (Expo / React Native, TypeScript) for browsing and booking sports pit
 
 An Expo / React Native app for booking sports pitches: sign in, browse pitches, open a pitch with its time slots, book one, and on the owner side create and edit pitches. It talks to a separate NestJS REST API.
 
+![Pitch list running as a web build](docs/pitches-list.png)
+
+*The app running as the Expo web export, with the API stubbed locally so the screens render without a backend.*
+
 ## Stack
 
 Expo Router, React Native, TypeScript, AsyncStorage for the session token, a typed API client in `services/api.ts` with the shapes in `types/api.ts` (the OpenAPI contract is `api-schema.json`).
